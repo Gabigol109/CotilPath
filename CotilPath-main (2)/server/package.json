@@ -1,0 +1,24 @@
+{
+  "name": "cotilpath-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API de contas (cadastro e login) do CotilPath",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.6"
+  }
+}
