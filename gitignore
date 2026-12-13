@@ -1,0 +1,6 @@
+# segredos e dependências: nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
